@@ -53,7 +53,7 @@ open src-tauri/target/debug/bundle/macos/PhotoNest.app
 ## 当前限制
 
 - 尚未完成 iPhone 真机传输验证。
-- Windows 适配器已经通过 `x86_64-pc-windows-msvc` 交叉编译检查，尚未在 Windows 真机运行。
+- Windows 适配器已经通过 `x86_64-pc-windows-msvc` 交叉编译检查，尚未在 Windows 真机运行。GitHub Actions 会在 Windows Runner 上构建 NSIS 安装包，并上传为 workflow artifact。
 - Live Photo 图片和视频目前作为独立文件保存和浏览，尚未完成配对播放。编辑成品、编辑描述、隐藏相簿和原片传输设置需要用测试样本逐项验收。
 - 预览依赖系统 WebView 解码能力，部分 HEIC、RAW 与 HEVC 可能只能导出。
 - 增量检查使用来源标识、时间和大小，完整内容校验需主动运行。日期缺失的文件夹样本归入 Unknown。未实现独立清单重建、字节级续传或系统通知。
