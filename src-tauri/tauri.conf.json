@@ -1,10 +1,34 @@
 {
- "$schema":"../node_modules/@tauri-apps/cli/config.schema.json",
- "productName":"PhotoNest","version":"0.1.0","identifier":"org.photonest.desktop",
- "build":{"beforeDevCommand":"npm run dev","devUrl":"http://127.0.0.1:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
- "app":{
-   "windows":[{"title":"PhotoNest","width":1140,"height":770,"minWidth":920,"minHeight":650,"center":true}],
-   "security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' asset: http://asset.localhost https://asset.localhost data:; media-src 'self' asset: http://asset.localhost https://asset.localhost; style-src 'self' 'unsafe-inline'","assetProtocol":{"enable":true,"scope":[]}}
- },
- "bundle":{"active":true,"targets":["app","nsis"],"icon":["icons/icon.png","icons/icon.icns","icons/icon.ico"],"macOS":{"minimumSystemVersion":"12.0"}}
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "PhotoNest",
+  "version": "0.1.0",
+  "identifier": "org.photonest.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "PhotoNest",
+        "width": 1140,
+        "height": 770,
+        "minWidth": 920,
+        "minHeight": 650,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' asset: http://asset.localhost https://asset.localhost data:; media-src 'self' asset: http://asset.localhost https://asset.localhost; style-src 'self' 'unsafe-inline'",
+      "assetProtocol": { "enable": true, "scope": [] }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "nsis"],
+    "icon": ["icons/icon.png", "icons/icon.icns", "icons/icon.ico"],
+    "macOS": { "minimumSystemVersion": "12.0" }
+  }
 }
